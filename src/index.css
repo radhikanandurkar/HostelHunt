@@ -1,0 +1,34 @@
+input[type='range'] {
+  width: 100%;
+  height: 6px;
+  /* Add 'appearance' to fix the warning */
+  appearance: none; 
+  -webkit-appearance: none;
+  background: #f3f4f6;
+  border-radius: 5px;
+  outline: none;
+}
+
+/* This styles the moving "thumb" (the circle) */
+input[type='range']::-webkit-slider-thumb {
+  /* Add 'appearance' here too to fix the warning */
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  background: #ea580c;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid white;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+/* This styles the circle for Firefox users */
+input[type='range']::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  background: #ea580c;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid white;
+}
